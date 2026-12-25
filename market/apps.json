@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-25T14:45:00+08:00",
+  "apps": [
+    {
+      "repository": "huiyadanli/RevokeMsgPatcher",
+      "name": "RevokeMsgPatcher",
+      "category": "效率与沟通",
+      "description": "微信与 QQ 防撤回工具。适配版本见作者的发布说明。",
+      "license": "GPL-3.0",
+      "featured": true
+    },
+    {
+      "repository": "clash-verge-rev/clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "category": "网络工具",
+      "description": "基于 Mihomo 的图形客户端，提供代理配置、规则和连接管理。",
+      "license": "GPL-3.0",
+      "featured": true
+    },
+    {
+      "repository": "Ray-lea/Argus",
+      "name": "Argus",
+      "category": "系统监控",
+      "description": "任务与资源监视。管理进程、性能历史、连接、服务和启动项。",
+      "license": "AGPL-3.0",
+      "featured": true
+    }
+  ]
+}

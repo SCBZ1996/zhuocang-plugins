@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "hostMinVersion": "0.0.22",
+  "updatedAt": "2026-12-25T14:45:00+08:00",
+  "plugins": [
+    { "id": "media", "name": "正在播放（系统播控）", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "识别网易云/QQ音乐/汽水音乐/Spotify/浏览器播放曲目，支持切歌、暂停与系统音量调节" },
+    { "id": "devices", "name": "无线外设电量", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "在胶囊中常驻显示蓝牙/2.4G外设电量环与低电量预警" },
+    { "id": "resources", "name": "硬件资源环", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "CPU / GPU / 内存彩色负载圆环（60% 橙、85% 红）与核心温度" },
+    { "id": "network", "name": "实时网速", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "固定列宽上下排列实时上传/下载速率，展开查看流量波形趋势" },
+    { "id": "weather", "name": "天气与预报", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "自动获取实时天气，胶囊展示气温，展开查看体感湿度与风速" },
+    { "id": "timer", "name": "番茄钟与倒计时", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "胶囊实时倒数，展开支持快速启动专注/休息/加时与响铃提醒" },
+    { "id": "notes", "name": "随手记与置顶便签", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "置顶一条便签到胶囊，展开快速预览或新建便签" },
+    { "id": "privacy", "name": "摄像头/麦克风隐私指示灯", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "实时检测后台程序占用摄像头（绿点）或麦克风（橙点），有占用时自动亮起" },
+    { "id": "ime", "name": "输入法与大小写指示", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "实时显示当前中/英文输入状态与 CapsLock 锁定指示" },
+    { "id": "shortcuts", "name": "快捷工具入口", "tier": 1, "version": "1.0.0", "defaultEnabled": true, "description": "展开一键触发截图、录屏、OCR、翻译、主窗口与锁屏" },
+
+    { "id": "clock", "name": "时钟与阴阳历", "tier": 2, "version": "1.0.0", "defaultEnabled": true, "description": "常驻时间显示，展开查看农历、法定节假日/周末倒计时与自定义纪念日" },
+    { "id": "translate", "name": "划词与快捷翻译", "tier": 2, "version": "1.0.0", "defaultEnabled": false, "description": "支持光标旁临时翻译胶囊，或在灵动岛内一键翻译剪贴板文本" },
+    { "id": "notifications", "name": "通知聚合与验证码提取", "tier": 2, "version": "1.0.0", "defaultEnabled": false, "description": "自动识别剪贴板与通知中的 4–8 位验证码并在灵动岛弹出「一键复制」" },
+    { "id": "battery", "name": "本机电源与充放电提醒", "tier": 2, "version": "1.0.0", "defaultEnabled": false, "description": "监控笔记本电源插拔与低电量告警，在灵动岛弹出充放电提示" },
+
+    { "id": "stocks", "name": "自选行情（A股/港股/美股）", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "通过国内实时行情源监控自选股涨跌幅，支持 A股(sh/sz)、港股(hk)、美股(us)" },
+    { "id": "football", "name": "五大联赛赛程比分", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "支持英超/西甲/德甲/意甲/法甲赛程比分与防剧透隐藏比分模式" },
+    { "id": "bilibili", "name": "B站粉丝与热门动态", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "支持配置 B站 UID 监控粉丝数，或展示 B站实时热门榜单并一键直达" },
+    { "id": "mail", "name": "IMAP 邮箱未读与验证码", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "支持 QQ/163/Gmail 等 IMAP 邮箱检查未读邮件（本地 DPAPI 加密授权码）" },
+    { "id": "im_alerts", "name": "微信 / QQ 快捷桥接", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "安全检测本机微信/QQ 运行状态，在灵动岛一键呼出聊天窗口（零注入防封号）" },
+    { "id": "nodeseek", "name": "NodeSeek 新帖监控", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "通过官方 RSS 订阅 NodeSeek 新帖并按关键词筛选，点击直达帖子" },
+    { "id": "downloads", "name": "下载监控（Aria2 / FluxDown）", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "实时监控本机 Aria2 / FluxDown 下载任务数与下载速度" },
+    { "id": "quota", "name": "AI / 云额度余量", "tier": 3, "version": "1.0.0", "defaultEnabled": false, "description": "追踪常用 AI/云服务剩余额度百分比，支持自定义 JSON 接口或手动记录" }
+  ]
+}
