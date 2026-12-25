@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:45:00+08:00",
+  "updatedAt": "2026-12-25T15:10:00+08:00",
   "apps": [
+    {
+      "repository": "SCBZ1996/FlowZip",
+      "name": "顺压 FlowZip",
+      "category": "文件与压缩",
+      "description": "极速压缩解压 · 免解压直看图包/视频 · 格式转换 · 文件三件套（开源纯净版）。",
+      "license": "MIT",
+      "featured": true
+    },
     {
       "repository": "huiyadanli/RevokeMsgPatcher",
       "name": "RevokeMsgPatcher",
