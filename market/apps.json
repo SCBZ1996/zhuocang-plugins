@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T15:10:00+08:00",
+  "updatedAt": "2026-12-28T15:16:08+08:00",
   "apps": [
     {
       "repository": "SCBZ1996/FlowZip",
@@ -32,6 +32,14 @@
       "category": "系统监控",
       "description": "任务与资源监视。管理进程、性能历史、连接、服务和启动项。",
       "license": "AGPL-3.0",
+      "featured": true
+    },
+    {
+      "repository": "luolangaga/tubatools",
+      "name": "图吧工具箱 WinUI 3",
+      "category": "硬件检测",
+      "description": "基于图吧工具箱的 WinUI 3 现代开源重构版，集成 CPU/GPU/硬盘/烤机验机等全套硬件检测工具（GPL-3.0 开源纯净版）。",
+      "license": "GPL-3.0",
       "featured": true
     }
   ]
